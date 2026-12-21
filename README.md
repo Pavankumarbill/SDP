@@ -116,7 +116,6 @@ Display of the recognised voice-command response is a pending part of the implem
 | Live liquid-level display | Completed |
 | Offline wake-word detection | Completed |
 | Voice command and quantity recognition | Completed |
-| Display of voice-command response | Pending |
 
 **Note:** Automatic dispensing using a physical pump or relay and automatic stopping at a target level are not part of the currently completed implementation.
 
