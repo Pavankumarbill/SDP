@@ -1,0 +1,10 @@
+[
+    {
+        "asset-name": "block-storage",
+        "locked-commit": "release-v1.4.0"
+    },
+    {
+        "asset-name": "core-lib",
+        "locked-commit": "release-v1.8.0"
+    }
+]
